@@ -6,13 +6,20 @@
    ------------------------------------------------------------------ */
 
 :root {
-  --paper: #ECEFEA;      /* drafting film */
-  --paper-deep: #E2E6E0; /* ruled sections */
-  --ink: #1F2428;        /* graphite ink */
-  --graphite: #59616A;   /* secondary text */
-  --hairline: #C3CAC6;   /* rules and borders */
-  --blue: #2C5A88;       /* construction blue: dimensions, links, actions */
-  --blue-soft: rgba(44, 90, 136, 0.09);
+  /* Shresth brand palette */
+  --purple: #50316F;     /* Deep Purple: brand accent, headings, links, buttons */
+  --white: #FFFFFF;      /* White: main canvas */
+  --charcoal: #222222;   /* Dark Charcoal: text */
+  --lavender: #EAE4F0;   /* Light Lavender: section backgrounds, cards, highlights */
+
+  /* Working tokens, all derived from the four brand colours */
+  --paper: var(--white);
+  --paper-deep: var(--lavender);
+  --ink: var(--charcoal);
+  --graphite: color-mix(in srgb, var(--charcoal) 75%, var(--white)); /* secondary text, still AA */
+  --hairline: color-mix(in srgb, var(--lavender) 70%, var(--purple) 30%);
+  --blue: var(--purple);
+  --blue-soft: color-mix(in srgb, var(--purple) 6%, transparent);
 
   --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
   --body: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -63,6 +70,7 @@ h1, h2, h3 {
 }
 
 h2 {
+  color: var(--purple);
   font-size: var(--step-3);
   font-variation-settings: "wdth" 112;
   letter-spacing: -0.01em;
@@ -169,8 +177,8 @@ p { margin: 0 0 1em; }
     linear-gradient(90deg, var(--blue-soft) 1px, transparent 1px);
   background-size: 32px 32px;
   background-position: -1px -1px;
-  border: 1px solid var(--ink);
-  box-shadow: 0 0 0 6px var(--paper), 0 0 0 7px var(--hairline);
+  border: 1px solid var(--purple);
+  box-shadow: 0 0 0 6px var(--paper), 0 0 0 7px var(--lavender);
 }
 
 .hero-name {
@@ -341,10 +349,10 @@ p { margin: 0 0 1em; }
   border: 1px solid var(--blue);
   transition: background-color 0.15s ease, color 0.15s ease;
 }
-.btn-solid { background: var(--blue); color: #fff; }
+.btn-solid { background: var(--purple); color: var(--white); }
 .btn-solid:hover { background: var(--ink); border-color: var(--ink); }
 .btn-line { color: var(--blue); background: transparent; }
-.btn-line:hover { background: var(--blue); color: #fff; }
+.btn-line:hover { background: var(--purple); color: var(--white); }
 
 /* ---------------- Sections ---------------- */
 
@@ -534,6 +542,7 @@ p { margin: 0 0 1em; }
   flex-direction: column;
 }
 .venture h3 {
+  color: var(--purple);
   font-size: var(--step-3);
   font-variation-settings: "wdth" 118;
   margin-bottom: 1rem;
