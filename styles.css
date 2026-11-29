@@ -464,8 +464,6 @@ p { margin: 0 0 1em; }
 .service h3 { margin-bottom: 0.6rem; }
 .service p { color: var(--graphite); }
 
-.rates th { text-align: left; font-weight: 500; }
-.rates td { text-align: right; font-weight: 700; color: var(--blue); white-space: nowrap; }
 
 /* ---------------- Ventures ---------------- */
 
