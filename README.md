@@ -2,6 +2,8 @@
 
 Personal brand website of Shresth: mechanical engineer, builder and co-founder of ParyavaranX.
 
+Live at https://shresthfreewill.github.io
+
 Plain HTML, CSS and a little JavaScript, served by GitHub Pages from the `main` branch.
 
 ## Files

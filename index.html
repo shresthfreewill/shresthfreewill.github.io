@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shresth — Mechanical engineer and builder</title>
-  <meta name="description" content="Shresth is a mechanical engineer from Ahmedabad who designs mechanisms, embedded systems and the businesses around them. Co-founder of ParyavaranX.">
+  <meta name="description" content="Shresth is a mechanical engineer from Ahmedabad who designs drones, mechanisms and farm technology. Co-founder and Venture Lead of ParyavaranX.">
   <meta property="og:title" content="Shresth — Mechanical engineer and builder">
-  <meta property="og:description" content="Mechanisms, embedded systems, rockets, farm tech and the businesses around them. Based in Ahmedabad.">
+  <meta property="og:description" content="Drone systems, mechanisms, rockets, farm tech and the businesses around them. Based in Ahmedabad.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shresthfreewill.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +47,7 @@
         </div>
 
         <div class="hero-body">
-          <p class="lede">I design mechanisms, embedded systems and the businesses that put them to work. Right now that means sensor pods for drip-irrigated farms in Gujarat, a rocket flight computer, and a 3D printing service.</p>
+          <p class="lede">I design drone systems, mechanisms and the businesses that put them to work. Right now I'm building ParyavaranX, which gives drip-irrigated farms the sensors and intelligence to look after themselves.</p>
           <div class="hero-actions">
             <a class="btn btn-solid" href="#projects">See my projects</a>
             <a class="btn btn-line" href="#contact">Get in touch</a>
@@ -73,16 +74,46 @@
       <div class="wrap split">
         <h2 id="about-h">About</h2>
         <div class="prose">
-          <p>I'm a mechanical engineering student at Indus Institute of Technology and Engineering (Indus University), Ahmedabad. I like work that crosses the lines between mechanical design, electronics, software and business, and I'm happiest when an idea leaves the CAD screen and turns into something people can use.</p>
-          <p>Before engineering took over my week, I ran the Giant Bicycles store in Ahmedabad as store manager. I've also interned at Mercedes-Benz Central Star, served as Vice President of the Indus Mechanical Engineers Association, and represented Ahmedabad at TiE University Globals in Indore after winning the city chapter of the TiE Entrepreneurship Development Program.</p>
+          <p>I'm studying mechanical engineering at Indus Institute of Technology and Engineering (Indus University), Ahmedabad. I like work that crosses the lines between mechanical design, electronics, software and business, and I'm happiest when an idea leaves the CAD screen and turns into something people can use.</p>
+          <p>I've designed drone hardware that went into field testing, worked on luxury cars in a Mercedes-Benz workshop, and run a retail store's accounts and sales. Today I'm co-founder and Venture Lead at ParyavaranX, where I look after strategy, operations, finance, product design and manufacturing, and Vice President of the Indus Mechanical Engineering Association.</p>
+
+          <div class="timeline">
+            <h3>Experience</h3>
+            <ol>
+              <li>
+                <span class="when">Sep 2026 to now</span>
+                <div><strong>Co-founder and Venture Lead</strong>, ParyavaranX</div>
+              </li>
+              <li>
+                <span class="when">Aug 2025 to now</span>
+                <div><strong>Vice President</strong>, Indus Mechanical Engineering Association. I joined the technical and marketing team in 2025 and became VP in July 2026.</div>
+              </li>
+              <li>
+                <span class="when">May to Jul 2026</span>
+                <div><strong>Mechanical Engineer (intern)</strong>, Protthapan Technologies. UAV mechanisms, payload systems and engineering documentation standards.</div>
+              </li>
+              <li>
+                <span class="when">Dec 2024</span>
+                <div><strong>Apprentice Mechanic</strong>, Central Star Gujarat (Mercedes-Benz). Xentry diagnostics, servicing and engine assembly work.</div>
+              </li>
+              <li>
+                <span class="when">Apr to Jul 2024</span>
+                <div><strong>Cashier and Manager</strong>, Element Retail. Sales, accounts, reporting, events and vendor negotiation.</div>
+              </li>
+              <li>
+                <span class="when">Oct 2023 to Feb 2024</span>
+                <div><strong>Accounts and Purchases Manager</strong>, Heldymefoods</div>
+              </li>
+            </ol>
+          </div>
 
           <div class="toolkit">
             <h3>What I work with</h3>
             <dl>
-              <div><dt>CAD</dt><dd>Fusion 360, Onshape, AutoCAD. Parts, assemblies and drawings.</dd></div>
+              <div><dt>CAD and analysis</dt><dd>Fusion 360, Onshape, AutoCAD. Parametric modelling, reverse engineering, FEA and technical drawings.</dd></div>
               <div><dt>Electronics</dt><dd>Arduino, ESP32, ESP8266, LoRa SX1278, BMP280, MPU6050, motor drivers and field sensors.</dd></div>
               <div><dt>Software</dt><dd>Python, Arduino IDE, Git and GitHub. Sensor interfacing and hardware debugging.</dd></div>
-              <div><dt>Making</dt><dd>Bambu Lab A1 and Ender 3 printers. FDM prototyping from CAD to part.</dd></div>
+              <div><dt>Making</dt><dd>Bambu Lab A1 and Ender 3 printers. FDM prototyping from CAD to tested part.</dd></div>
             </dl>
           </div>
         </div>
@@ -94,26 +125,59 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="projects-h">Projects</h2>
-          <p>Things I've designed, wired, printed or flown. Write-ups for each are on the way.</p>
+          <p>Things I've designed, wired, printed or flown. Full write-ups for each are on the way.</p>
         </div>
 
         <ol class="parts">
           <li class="part">
             <span class="part-no" aria-hidden="true">1</span>
             <div class="part-main">
-              <h3>ParyavaranX farm pods</h3>
-              <p>A sensing and automation layer for farms that already use drip irrigation. Pods in each zone read soil moisture, soil temperature, air temperature and humidity, report to a Master Pod, and the farmer gets plain-language reports on WhatsApp.</p>
+              <h3>Adaptive drone landing and docking system</h3>
+              <p>A vehicle-mounted dock for launching and recovering UAVs: an electromechanical lifting platform inside a protective enclosure, rated for a 15 kg payload. I led its development during my internship at Protthapan Technologies.</p>
             </div>
-            <ul class="part-spec" aria-label="Key components">
-              <li>Sensor pods</li><li>Master Pod</li><li>Cloud reports</li><li>WhatsApp</li>
+            <ul class="part-spec" aria-label="Key features">
+              <li>Lifting platform</li><li>15 kg payload</li><li>Vehicle mounted</li><li>Fusion 360</li>
             </ul>
           </li>
 
           <li class="part">
             <span class="part-no" aria-hidden="true">2</span>
             <div class="part-main">
+              <h3>UAV landing gear and payload hardware</h3>
+              <p>A redesigned PLA landing gear that went from 35 g to 23 g while keeping its compressive strength and doubling its shear strength. Alongside it, a modular payload release that's 40% lighter and twice as fast to make, and a sliding-rail payload interface that cut changeover time by 90%.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key features">
+              <li>35 g to 23 g</li><li>2× shear strength</li><li>90% faster changeover</li><li>FEA</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">3</span>
+            <div class="part-main">
+              <h3>3-axis FPV optics mount</h3>
+              <p>A precision camera mount for a drone-mounted rocket launcher used by the Indian Army. Lead screws set azimuth, elevation and 0 to 15° of pitch, and the optics held a repeatable zero and stable live video through field testing.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key features">
+              <li>M8 lead screws</li><li>FPV camera and VTX</li><li>Field tested</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">4</span>
+            <div class="part-main">
+              <h3>ParyavaranX farm pods</h3>
+              <p>Sensor pods for farms that already use drip irrigation. They read soil moisture, soil temperature, air temperature and humidity, report to a Master Pod, and the farmer gets advice on WhatsApp in their own language.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key components">
+              <li>Sensor pods</li><li>Master Pod</li><li>Cloud and AI</li><li>WhatsApp</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">5</span>
+            <div class="part-main">
               <h3>Rocket flight computer</h3>
-              <p>An avionics board for Project Rome and Project Romulus: altitude and motion logging for flight analysis, with flights planned in OpenRocket. Next up is reliable telemetry.</p>
+              <p>An avionics board for Project Rome and Project Romulus that logs altitude and motion for flight analysis, with flights planned in OpenRocket. Next up is reliable telemetry.</p>
             </div>
             <ul class="part-spec" aria-label="Key components">
               <li>Arduino Nano</li><li>BMP280</li><li>MPU6050</li><li>SD logging</li><li>OpenRocket</li>
@@ -121,24 +185,13 @@
           </li>
 
           <li class="part">
-            <span class="part-no" aria-hidden="true">3</span>
+            <span class="part-no" aria-hidden="true">6</span>
             <div class="part-main">
               <h3>FarmBot rover</h3>
-              <p>A small agricultural rover that drives between rows, checks soil moisture, and knows when it's raining.</p>
+              <p>A small agricultural rover that drives between crop rows, checks soil moisture, and knows when it's raining.</p>
             </div>
             <ul class="part-spec" aria-label="Key components">
               <li>ESP32</li><li>L298N driver</li><li>Soil moisture sensor</li><li>LM393 rain module</li>
-            </ul>
-          </li>
-
-          <li class="part">
-            <span class="part-no" aria-hidden="true">4</span>
-            <div class="part-main">
-              <h3>Mechanism studies</h3>
-              <p>A scissor elevator, drone landing gear and other linkages, designed and tested in CAD before they're printed and assembled.</p>
-            </div>
-            <ul class="part-spec" aria-label="Key components">
-              <li>Fusion 360</li><li>Linkage design</li><li>3D-printed parts</li>
             </ul>
           </li>
         </ol>
@@ -156,12 +209,12 @@
         <div class="services">
           <article class="service">
             <h3>3D printing</h3>
-            <p>Custom FDM prints on a Bambu Lab A1. Bring a file, or I'll model it for you.</p>
+            <p>Custom FDM prints on a Bambu Lab A1. Bring a file, or I'll model it for you. Student rates available.</p>
           </article>
 
           <article class="service">
             <h3>CAD and product design</h3>
-            <p>Part and assembly modelling, mechanism design and drawings ready for manufacture, in Fusion 360 or Onshape.</p>
+            <p>Part and assembly modelling, reverse engineering, mechanism design and drawings ready for manufacture, in Fusion 360 or Onshape.</p>
           </article>
 
           <article class="service">
@@ -183,10 +236,10 @@
 
         <div class="ventures">
           <article class="venture">
-            <p class="venture-role">Co-founder and team leader</p>
+            <p class="venture-role">Co-founder and Venture Lead</p>
             <h3>ParyavaranX</h3>
-            <p>Agritech from Gujarat: we make existing farms intelligent. An affordable layer of sensors and automation for farms that already have drip irrigation, built by four co-founders from Indus University.</p>
-            <p class="venture-status">Early prototype, preparing a first farm pilot</p>
+            <p>An AI-driven platform that monitors, diagnoses, advises and eventually automates farms, starting with India's 27 lakh drip-irrigation farmers. Built with Nitanshu Patel, Darshini Brahmbhatt and Prutha Patel from Indus University.</p>
+            <p class="venture-status">Winner of the TiE U 2026 Ahmedabad chapter finals, going on to the TiE U Global finals at the TiE Global Summit in Indore, 13 to 15 December 2026.</p>
           </article>
 
           <article class="venture">
@@ -207,7 +260,7 @@
           <li><h3>Rocketry</h3><p>Model rockets, simulations and the electronics that fly in them.</p></li>
           <li><h3>Cycling</h3><p>On the road, and for a while, on the shop floor at Giant.</p></li>
           <li><h3>Cars</h3><p>Automotive engineering, and anything with a well-designed drivetrain.</p></li>
-          <li><h3>Making</h3><p>Printing, tinkering and taking things apart to see how they work.</p></li>
+          <li><h3>Factory visits</h3><p>From a 1,200 MW riverbed powerhouse to CNC shop floors, I like seeing how things get made.</p></li>
         </ul>
       </div>
     </section>
@@ -216,9 +269,12 @@
     <section class="section section-ruled" id="blog" aria-labelledby="blog-h">
       <div class="wrap split">
         <h2 id="blog-h">Blog</h2>
-        <div class="blog-empty">
-          <p>The first posts are being written. I'll be writing about building hardware as a student, the engineering behind my projects, and what I learn starting a company.</p>
-          <a class="btn btn-line" href="#contact">Tell me what to write about</a>
+        <div class="posts">
+          <article class="post">
+            <h3><a href="https://www.linkedin.com/pulse/getting-ring-via-nine-five-shresth-sinha-l925f/">Getting in the Ring via Nine to Five</a></h3>
+            <p>What I learned from working full-time before starting my degree, and how it changed the way I approach engineering. On LinkedIn.</p>
+          </article>
+          <p class="posts-note">More posts are being written, about building hardware as a student, the engineering behind my projects, and starting a company.</p>
         </div>
       </div>
     </section>
@@ -228,14 +284,11 @@
       <div class="wrap split">
         <h2 id="contact-h">Contact</h2>
         <div>
-          <p class="contact-lede">For projects, print orders, collaborations or a conversation about farms and rockets, email is the quickest way to reach me.</p>
+          <p class="contact-lede">For projects, print orders, collaborations or a conversation about farms, drones and rockets, email is the quickest way to reach me.</p>
           <a class="contact-email" href="mailto:freewillengineering@gmail.com">freewillengineering@gmail.com</a>
           <ul class="contact-links">
-            <li><a href="https://github.com/freewillengineering">GitHub</a></li>
-            <!-- Add more once the links are ready:
-            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li>
-            <li><a href="https://www.instagram.com/YOUR-HANDLE">Instagram</a></li>
-            -->
+            <li><a href="https://www.linkedin.com/in/shresthfreewill">LinkedIn</a></li>
+            <li><a href="https://github.com/shresthfreewill">GitHub</a></li>
           </ul>
         </div>
       </div>
