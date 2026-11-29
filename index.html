@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shresth — Mechanical engineer and builder</title>
+  <meta name="description" content="Shresth is a mechanical engineer from Ahmedabad who designs mechanisms, embedded systems and the businesses around them. Co-founder of ParyavaranX.">
+  <meta property="og:title" content="Shresth — Mechanical engineer and builder">
+  <meta property="og:description" content="Mechanisms, embedded systems, rockets, farm tech and the businesses around them. Based in Ahmedabad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Shresth, back to top">Shresth</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#ventures">Ventures</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: the page opens like a drawing sheet -->
+    <section class="hero" id="top">
+      <div class="wrap hero-sheet">
+        <div class="hero-name">
+          <div class="dim" aria-hidden="true">
+            <span class="dim-line"></span>
+            <span class="dim-label">mechanical engineer who builds things</span>
+          </div>
+          <h1>Shresth</h1>
+        </div>
+
+        <div class="hero-body">
+          <p class="lede">I design mechanisms, embedded systems and the businesses that put them to work. Right now that means sensor pods for drip-irrigated farms in Gujarat, a rocket flight computer, and a 3D printing service.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#projects">See my projects</a>
+            <a class="btn btn-line" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <img src="assets/shresth.jpg" alt="Portrait of Shresth" width="480" height="600"
+               onerror="this.parentElement.classList.add('is-empty'); this.remove()">
+          <figcaption class="portrait-empty">Photo goes here<br><span>assets/shresth.jpg</span></figcaption>
+        </figure>
+
+        <dl class="title-block">
+          <div><dt>Name</dt><dd>Shresth</dd></div>
+          <div><dt>Discipline</dt><dd>Mechanical engineering</dd></div>
+          <div><dt>Based in</dt><dd>Ahmedabad, Gujarat</dd></div>
+          <div><dt>Currently</dt><dd>Co-founder, ParyavaranX</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-h">
+      <div class="wrap split">
+        <h2 id="about-h">About</h2>
+        <div class="prose">
+          <p>I'm a mechanical engineering student at Indus Institute of Technology and Engineering (Indus University), Ahmedabad. I like work that crosses the lines between mechanical design, electronics, software and business, and I'm happiest when an idea leaves the CAD screen and turns into something people can use.</p>
+          <p>Before engineering took over my week, I ran the Giant Bicycles store in Ahmedabad as store manager. I've also interned at Mercedes-Benz Central Star, served as Vice President of the Indus Mechanical Engineers Association, and represented Ahmedabad at TiE University Globals in Indore after winning the city chapter of the TiE Entrepreneurship Development Program.</p>
+
+          <div class="toolkit">
+            <h3>What I work with</h3>
+            <dl>
+              <div><dt>CAD</dt><dd>Fusion 360, Onshape, AutoCAD. Parts, assemblies and drawings.</dd></div>
+              <div><dt>Electronics</dt><dd>Arduino, ESP32, ESP8266, LoRa SX1278, BMP280, MPU6050, motor drivers and field sensors.</dd></div>
+              <div><dt>Software</dt><dd>Python, Arduino IDE, Git and GitHub. Sensor interfacing and hardware debugging.</dd></div>
+              <div><dt>Making</dt><dd>Bambu Lab A1 and Ender 3 printers. FDM prototyping from CAD to part.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS: laid out as a parts list -->
+    <section class="section section-ruled" id="projects" aria-labelledby="projects-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-h">Projects</h2>
+          <p>Things I've designed, wired, printed or flown. Write-ups for each are on the way.</p>
+        </div>
+
+        <ol class="parts">
+          <li class="part">
+            <span class="part-no" aria-hidden="true">1</span>
+            <div class="part-main">
+              <h3>ParyavaranX farm pods</h3>
+              <p>A sensing and automation layer for farms that already use drip irrigation. Pods in each zone read soil moisture, soil temperature, air temperature and humidity, report to a Master Pod, and the farmer gets plain-language reports on WhatsApp.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key components">
+              <li>Sensor pods</li><li>Master Pod</li><li>Cloud reports</li><li>WhatsApp</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">2</span>
+            <div class="part-main">
+              <h3>Rocket flight computer</h3>
+              <p>An avionics board for Project Rome and Project Romulus: altitude and motion logging for flight analysis, with flights planned in OpenRocket. Next up is reliable telemetry.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key components">
+              <li>Arduino Nano</li><li>BMP280</li><li>MPU6050</li><li>SD logging</li><li>OpenRocket</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">3</span>
+            <div class="part-main">
+              <h3>FarmBot rover</h3>
+              <p>A small agricultural rover that drives between rows, checks soil moisture, and knows when it's raining.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key components">
+              <li>ESP32</li><li>L298N driver</li><li>Soil moisture sensor</li><li>LM393 rain module</li>
+            </ul>
+          </li>
+
+          <li class="part">
+            <span class="part-no" aria-hidden="true">4</span>
+            <div class="part-main">
+              <h3>Mechanism studies</h3>
+              <p>A scissor elevator, drone landing gear and other linkages, designed and tested in CAD before they're printed and assembled.</p>
+            </div>
+            <ul class="part-spec" aria-label="Key components">
+              <li>Fusion 360</li><li>Linkage design</li><li>3D-printed parts</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="services-h">Services</h2>
+          <p>Need a part designed, a prototype printed, or a sensor idea turned into a working board? Send me what you have, even if it's a sketch.</p>
+        </div>
+
+        <div class="services">
+          <article class="service">
+            <h3>3D printing</h3>
+            <p>Custom FDM prints on a Bambu Lab A1. Bring a file, or I'll model it for you.</p>
+            <table class="rates">
+              <caption>PLA, priced by weight</caption>
+              <tbody>
+                <tr><th scope="row">General</th><td>₹9 / g</td></tr>
+                <tr><th scope="row">Students</th><td>₹8 / g</td></tr>
+                <tr><th scope="row">Indus University students</th><td>₹7 / g</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="service">
+            <h3>CAD and product design</h3>
+            <p>Part and assembly modelling, mechanism design and drawings ready for manufacture, in Fusion 360 or Onshape.</p>
+          </article>
+
+          <article class="service">
+            <h3>Prototypes and IoT</h3>
+            <p>Arduino and ESP32 builds with sensors, motor drivers and wireless links, from a breadboard to a printed enclosure.</p>
+          </article>
+        </div>
+        <a class="btn btn-solid" href="#contact">Ask for a quote</a>
+      </div>
+    </section>
+
+    <!-- VENTURES -->
+    <section class="section section-ruled" id="ventures" aria-labelledby="ventures-h">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="ventures-h">Business ventures</h2>
+          <p>The companies I'm building. Each one stands on its own.</p>
+        </div>
+
+        <div class="ventures">
+          <article class="venture">
+            <p class="venture-role">Co-founder and team leader</p>
+            <h3>ParyavaranX</h3>
+            <p>Agritech from Gujarat: we make existing farms intelligent. An affordable layer of sensors and automation for farms that already have drip irrigation, built by four co-founders from Indus University.</p>
+            <p class="venture-status">Early prototype, preparing a first farm pilot</p>
+          </article>
+
+          <article class="venture">
+            <p class="venture-role">Founder</p>
+            <h3>Freewill Engineering</h3>
+            <p>My engineering practice for design, prototyping and making. Its own website is in the works.</p>
+            <a class="venture-link" href="https://freewillengineering.github.io">freewillengineering.github.io</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBBIES -->
+    <section class="section" id="hobbies" aria-labelledby="hobbies-h">
+      <div class="wrap split">
+        <h2 id="hobbies-h">Hobbies</h2>
+        <ul class="hobbies">
+          <li><h3>Rocketry</h3><p>Model rockets, simulations and the electronics that fly in them.</p></li>
+          <li><h3>Cycling</h3><p>On the road, and for a while, on the shop floor at Giant.</p></li>
+          <li><h3>Cars</h3><p>Automotive engineering, and anything with a well-designed drivetrain.</p></li>
+          <li><h3>Making</h3><p>Printing, tinkering and taking things apart to see how they work.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section section-ruled" id="blog" aria-labelledby="blog-h">
+      <div class="wrap split">
+        <h2 id="blog-h">Blog</h2>
+        <div class="blog-empty">
+          <p>The first posts are being written. I'll be writing about building hardware as a student, the engineering behind my projects, and what I learn starting a company.</p>
+          <a class="btn btn-line" href="#contact">Tell me what to write about</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap split">
+        <h2 id="contact-h">Contact</h2>
+        <div>
+          <p class="contact-lede">For projects, print orders, collaborations or a conversation about farms and rockets, email is the quickest way to reach me.</p>
+          <a class="contact-email" href="mailto:freewillengineering@gmail.com">freewillengineering@gmail.com</a>
+          <ul class="contact-links">
+            <li><a href="https://github.com/freewillengineering">GitHub</a></li>
+            <!-- Add more once the links are ready:
+            <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/YOUR-HANDLE">Instagram</a></li>
+            -->
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Designed and built by Shresth in Ahmedabad.</p>
+      <p>Revision <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
