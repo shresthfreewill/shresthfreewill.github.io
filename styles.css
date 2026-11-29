@@ -11,6 +11,7 @@
   --white: #FFFFFF;      /* White: main canvas */
   --charcoal: #222222;   /* Dark Charcoal: text */
   --lavender: #EAE4F0;   /* Light Lavender: section backgrounds, cards, highlights */
+  --cherry: #D2042D;     /* Cherry red: only for WINS in the motto */
 
   /* Working tokens, all derived from the four brand colours */
   --paper: var(--white);
@@ -453,6 +454,45 @@ p { margin: 0 0 1em; }
 .post p { margin: 0; color: var(--graphite); }
 .posts-note { color: var(--graphite); }
 
+/* Motto on the dimension line */
+.dim-label.motto {
+  color: #000000;
+  font-weight: 700;
+  font-variation-settings: "wdth" 110;
+  letter-spacing: 0.14em;
+  font-size: clamp(0.8rem, 1.5vw, 1rem);
+}
+.motto-wins { color: var(--cherry); }
+
+/* Services: sub-list */
+.service-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  border-top: 1px solid var(--hairline);
+}
+.service-list li {
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--hairline);
+}
+
+/* Ventures: social links */
+.venture-links {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.contact-links { flex-wrap: wrap; gap: 0.75rem 1.5rem; }
+
 /* ---------------- Projects: parts list ---------------- */
 
 .parts {
@@ -510,7 +550,7 @@ p { margin: 0 0 1em; }
 
 .services {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1.4fr 1fr 1fr;
   border-top: 1px solid var(--ink);
   margin-bottom: 2.5rem;
 }
