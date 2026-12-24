@@ -12,6 +12,7 @@ Plain HTML, CSS and a little JavaScript, served by GitHub Pages from the `main` 
 - `styles.css` holds the design (drafting-sheet look, Archivo and Source Serif 4)
 - `script.js` runs the mobile menu and the active-section highlight
 - `assets/` holds images and the favicon
+- `chhayaverma/` is a separate website for Chhaya Verma, at https://shresthfreewill.github.io/chhayaverma/ (draft, hidden from search engines)
 
 ## Adding your photo
 
