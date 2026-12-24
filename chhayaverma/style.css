@@ -106,9 +106,13 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 @media(max-width:760px){.ideas{grid-template-columns:minmax(0,1fr);gap:32px}}
 
 /* Contact */
+#contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:44px;align-items:center}
 #contact h2{margin-bottom:16px}
 .mail{margin-top:26px;max-width:none;font:400 clamp(25px,4.2vw,46px)/1.15 var(--serif);color:var(--wine)}
 .mail a{text-decoration-thickness:1.5px;text-underline-offset:6px}
+.logo{display:block;width:120px;height:auto;margin-top:18px}
+#contact .logo{width:clamp(170px,20vw,260px);margin:0}
+@media(max-width:700px){#contact{grid-template-columns:minmax(0,1fr)}}
 footer{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;background:var(--deep);color:#fbe6e3;font-size:15px;padding:16px var(--side)}
 footer a{display:flex;align-items:center;min-height:44px}
 
