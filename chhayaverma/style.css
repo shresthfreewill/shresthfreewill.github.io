@@ -75,7 +75,7 @@ nav a:hover{text-decoration:underline;text-underline-offset:5px}
 /* Journey */
 .chapter{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 32px;margin-top:44px;padding-top:28px;border-top:1.5px solid var(--wine)}
 .chapter h3{font-size:clamp(26px,2.6vw,32px);color:var(--wine)}
-.chapter li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:2px 24px}
+.chapter li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:2px 24px}
 .chapter li+li{margin-top:30px}
 .when{font-weight:600;color:var(--wine);line-height:1.45}
 .where{color:#5c2a3d}
